@@ -1,7 +1,8 @@
-results/
-data/
-__pycache__/
-*.pt
-private_id_map.csv
-private_*
-.ipynb_checkpoints/
+accelerate==1.16.0
+datasets==4.8.5
+matplotlib==3.10.0
+numpy==2.4.6
+pandas==2.2.3
+pyarrow==23.0.1
+scikit-learn==1.6.1
+transformers==5.24.0
